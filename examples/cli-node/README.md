@@ -45,7 +45,7 @@ You should see:
 Paste this into Claude Code, Codex, Cursor or another coding agent:
 
 ```text
-Clone https://github.com/yohaneowo/vibe-readme-template and set it up. If the repo has an AGENTS.md, read it first.
+Clone https://github.com/finalseries/FinalReadme and set it up. If the repo has an AGENTS.md, read it first.
 Then run the Quickstart in examples/cli-node/README.md from the clone root and show me the output of `npm test` run in examples/cli-node.
 ```
 
@@ -62,7 +62,7 @@ More examples: [`tally.test.mjs`][tests]
 
 ## Status
 
-Version 0.1.0 (package.json). A fixture of the vibe-readme-template kit; its tests are configured in the kit's CI workflow.
+Version 0.1.0 (package.json). A fixture of the FinalReadme kit; its tests are configured in the kit's CI workflow.
 
 ## Where things live
 
@@ -81,11 +81,11 @@ Issues and pull requests are welcome. Rules for changes are in [AGENTS.md][agent
 
 <!-- Reference links: every Markdown link URL in this file is declared once, here. -->
 [quickstart]: #quickstart
-[issues]: https://github.com/yohaneowo/vibe-readme-template/issues/new/choose
+[issues]: https://github.com/finalseries/FinalReadme/issues/new/choose
 [tests]: tally.test.mjs
 [agents]: ../../AGENTS.md
 [decisions]: DECISIONS.md
-[ci-badge]: https://github.com/yohaneowo/vibe-readme-template/actions/workflows/check.yml/badge.svg
-[ci-url]: https://github.com/yohaneowo/vibe-readme-template/actions/workflows/check.yml
-[license-badge]: https://img.shields.io/github/license/yohaneowo/vibe-readme-template
+[ci-badge]: https://github.com/finalseries/FinalReadme/actions/workflows/check.yml/badge.svg
+[ci-url]: https://github.com/finalseries/FinalReadme/actions/workflows/check.yml
+[license-badge]: https://img.shields.io/github/license/finalseries/FinalReadme
 [license-url]: ../../LICENSE
