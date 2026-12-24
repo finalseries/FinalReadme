@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- block:hero · the core text is the default variant (text-only). A blocks/hero.md variant replaces everything from this marker through the nav-link row; use one only if a logo or banner file exists in the repo. -->
-# vibe-readme-template
+# FinalReadme
 
 **A README template, a catalog of optional blocks and a contract that tells a coding agent how to compose a README from facts in your repository.**
 
@@ -35,8 +35,8 @@ Requires Git to clone the kit. The template, the blocks and the contract are Mar
 From the root of your own project, clone the kit next to it and copy the template to a new draft file:
 
 ```sh
-git clone https://github.com/yohaneowo/vibe-readme-template.git ../vibe-readme-template
-cp ../vibe-readme-template/templates/README.core.md README.draft.md
+git clone https://github.com/finalseries/FinalReadme.git ../FinalReadme
+cp ../FinalReadme/templates/README.core.md README.draft.md
 ```
 
 For the full layout, copy `templates/README.full.md` or `templates/README.full-tasks.md` instead. Your existing README.md stays untouched. Fill every double-brace slot in README.draft.md from facts in your repository, delete every `slot:` comment, then check it as shown under Usage.
@@ -47,8 +47,8 @@ Replace `COMMIT` with a tag or commit SHA of this repository that you have read,
 
 ```text
 Write README.draft.md in the root of this repository by following the contract at
-https://raw.githubusercontent.com/yohaneowo/vibe-readme-template/COMMIT/agent/COMPOSE.md
-with KIT = https://raw.githubusercontent.com/yohaneowo/vibe-readme-template/COMMIT
+https://raw.githubusercontent.com/finalseries/FinalReadme/COMMIT/agent/COMPOSE.md
+with KIT = https://raw.githubusercontent.com/finalseries/FinalReadme/COMMIT
 Do not modify README.md. Do not run any command until I allow it. Show me the FACTS list and the decision table.
 ```
 
@@ -60,7 +60,7 @@ Read the draft, whether you or an agent wrote it, and replace README.md with it 
 The check is optional and needs Node.js; CI runs it on Node.js 22. Run it from your project directory, with `--track full` before `--readme` for a draft built from a full template, and replace README.md once it reports 0 failures:
 
 ```console
-$ node ../vibe-readme-template/scripts/check.mjs --readme README.draft.md
+$ node ../FinalReadme/scripts/check.mjs --readme README.draft.md
 check: 1 file read, 0 failures
 $ mv README.draft.md README.md
 ```
@@ -74,7 +74,7 @@ Two composed examples, each with its FACTS list and decision table: [`examples/`
 
 <!-- block:callouts · preview -->
 > [!NOTE]
-> vibe-readme-template is a preview (v0.1). File names, caps and contract wording can change between preview versions.
+> FinalReadme is a preview (v0.1). File names, caps and contract wording can change between preview versions.
 
 ## Known limitations
 
@@ -128,7 +128,7 @@ Where the lean track takes a different approach (a text stack line, a contributo
 [quickstart]: #quickstart
 [catalog]: blocks/INDEX.md
 [compose]: agent/COMPOSE.md
-[issues]: https://github.com/yohaneowo/vibe-readme-template/issues/new/choose
+[issues]: https://github.com/finalseries/FinalReadme/issues/new/choose
 [core]: templates/README.core.md
 [full]: templates/README.full.md
 [full-tasks]: templates/README.full-tasks.md
@@ -149,7 +149,7 @@ Where the lean track takes a different approach (a text stack line, a contributo
 [ack-1]: https://github.com/othneildrew/Best-README-Template
 [ack-2]: https://github.com/kautukkundan/Awesome-Profile-README-templates
 [ack-3]: https://github.com/iuricode/readme-template
-[ci-badge]: https://github.com/yohaneowo/vibe-readme-template/actions/workflows/check.yml/badge.svg
-[ci-url]: https://github.com/yohaneowo/vibe-readme-template/actions/workflows/check.yml
-[license-badge]: https://img.shields.io/github/license/yohaneowo/vibe-readme-template
+[ci-badge]: https://github.com/finalseries/FinalReadme/actions/workflows/check.yml/badge.svg
+[ci-url]: https://github.com/finalseries/FinalReadme/actions/workflows/check.yml
+[license-badge]: https://img.shields.io/github/license/finalseries/FinalReadme
 [license-url]: LICENSE
