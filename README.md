@@ -101,6 +101,7 @@ Preview (v0.1). The project track has a lean and two full templates, a contract,
 | Decide what belongs in README.md, AGENTS.md or llms.txt | [agent/SSOT.md][ssot] |
 | See which GitHub rendering behaviour is verified | [docs/RENDERING.md][rendering] |
 | See alerts, collapsed sections, diagrams and maps next to their code | [docs/FORMATTING.md][formatting] |
+| Make a banner or social preview image with Socialify | [docs/SOCIAL-PREVIEW.md][social-preview] |
 | Change this repository | [AGENTS.md][agents] |
 
 ## Contributing
@@ -135,6 +136,7 @@ Where the lean track takes a different approach (a text stack line, a contributo
 [profile-full]: templates/PROFILE.full.md
 [profile-styles]: templates/profile-styles/
 [formatting]: docs/FORMATTING.md
+[social-preview]: docs/SOCIAL-PREVIEW.md
 [badge-catalog]: docs/BADGE-CATALOG.md
 [coverage]: docs/LEGACY-COVERAGE.md
 [notices]: THIRD_PARTY_NOTICES.md
