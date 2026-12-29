@@ -47,7 +47,7 @@ const VARIANT_CAPS = { badges: 6, callouts: 7, credits: 8, demo: 5, hero: 6, pro
 
 // Mirrors of blocks/INDEX.md, the normative source. checkRepo() fails when the catalog disagrees.
 const OPTIONAL_IDS = ['demo', 'features', 'architecture', 'compat', 'callouts', 'credits'];
-const FULL_IDS = ['toc', 'back-to-top', 'about', 'built-with', 'roadmap', 'contributing', 'contact', 'stats-cards', 'map', 'contents'];
+const FULL_IDS = ['toc', 'back-to-top', 'about', 'built-with', 'roadmap', 'contributing', 'contact', 'stats-cards', 'star-history', 'map', 'contents'];
 const PROFILE_IDS = ['profile'];
 
 // Badge hosts allowed by blocks/INDEX.md, global rule 4. An image from one of these counts as a badge.
@@ -64,6 +64,7 @@ const LIVE_WIDGET_URLS = [
   /^https:\/\/streak-stats\.demolab\.com\//i,
   /^https:\/\/komarev\.com\/ghpvc\//i,
   /^https:\/\/contrib\.rocks\/image\?/i,
+  /^https:\/\/api\.star-history\.com\/chart\?/i,
 ];
 const FIXED_IMAGE_URLS = [
   /^https:\/\/github\.com\/[^/?#]+\.png$/i,

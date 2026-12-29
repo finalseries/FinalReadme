@@ -42,7 +42,8 @@ Nothing here was confirmed by rendering test pages on GitHub.
 
 ## Third-party hosts
 
-Each host on the allow-list in `blocks/INDEX.md` (rule 4 and override 3), with the response to one request on 2026-12-03.
+Each host on the allow-list in `blocks/INDEX.md` (rule 4 and override 3), with the response to one request on 2026-12-03
+(`api.star-history.com`: 2026-12-29).
 
 | Host | Request | Response |
 | --- | --- | --- |
@@ -52,11 +53,18 @@ Each host on the allow-list in `blocks/INDEX.md` (rule 4 and override 3), with t
 | `streak-stats.demolab.com` | `/?user=iuricode&theme=dark&hide_border=false` | 200, SVG |
 | `komarev.com` | `/ghpvc/?username=iuricode&color=006bed` | 200, SVG |
 | `contrib.rocks` | `/image?repo=othneildrew/Best-README-Template` | 200, SVG |
+| `api.star-history.com` | `/chart?repos=wei/socialify&type=date&legend=top-left`, and the same with `&theme=dark` | 200, SVG |
 | `github.com` | `/iuricode.png` | 200, PNG after redirect |
 | `raw.githubusercontent.com` | `/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png` | 200, PNG |
 
 The source repositories load stats cards from the public github-readme-stats instance on Vercel. On 2026-12-03 it answered 503 with
 `X-Vercel-Error: DEPLOYMENT_PAUSED`, so the kit uses GitHub-Stats-Extended, a fork whose [README][gse] says that migrating needs only a change of domain.
+
+Star History answers some chart requests without a token with 403 and the text "GitHub refused access to OWNER/REPO.", in which case the image does
+not render. On 2026-12-29, without a token, `badges/shields`, `wei/socialify` and `star-history/star-history` answered 200,
+`othneildrew/Best-README-Template` answered 403, and `iuricode/readme-template` answered 403 and, minutes later, 200. The embed in the
+[Star History README][star-history] carries a `sealed_token` parameter. Star History [says][star-history-token] that the token supplied for a README embed is
+encrypted and can go into a public README; the kit has not verified that, nor that a token prevents the 403.
 
 [basic]: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 [collapsed]: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections
@@ -73,3 +81,5 @@ The source repositories load stats cards from the public github-readme-stats ins
 [changelog]: https://github.blog/changelog/2022-08-15-specify-theme-context-for-images-in-markdown-ga/
 [gse]: https://github.com/stats-organization/github-stats-extended#migration-from-github-readme-stats
 [profile-readme]: https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme
+[star-history]: https://github.com/star-history/star-history#readme
+[star-history-token]: https://www.star-history.com/blog/github-stargazer-api-restriction

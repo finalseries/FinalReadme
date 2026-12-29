@@ -1,4 +1,4 @@
-# Block catalog v0.4
+# Block catalog v0.5
 
 This file is the catalog and the normative source for "include when" conditions and caps.
 The template headers, `agent/COMPOSE.md` and `scripts/check.mjs` repeat some of these numbers; they mirror this file,
@@ -81,7 +81,7 @@ from `templates/README.core.md` or `templates/PROFILE.core.md`; those follow the
    images may come from these third-party services, which can be unavailable or change without notice. Live widgets, which
    change with the data they show: `github-stats-extended.vercel.app` (stats and top-language cards),
    `streak-stats.demolab.com` (streak card), `komarev.com/ghpvc` (visitor counter), `contrib.rocks/image` (contributor
-   image). Fixed images, not counted as widgets: `github.com/<login>.png` (avatars and organisation logos),
+   image), `api.star-history.com/chart` (star history chart). Fixed images, not counted as widgets: `github.com/<login>.png` (avatars and organisation logos),
    `raw.githubusercontent.com/github/explore/` at a pinned commit (skill icons). No other host.
 4. Placement. Overrides global rule 5 for the two full templates. Blocks sit where the full template puts them. A block the
    template has no place for goes after Usage (`README.full.md`) or after the Using section (`README.full-tasks.md`), each
@@ -157,6 +157,7 @@ from `templates/README.core.md` or `templates/PROFILE.core.md`; those follow the
 | contributing | full | How to contribute. Variants: fork steps, fork steps with docs link, invitation, contributions welcome | The repo accepts pull requests: CONTRIBUTING.md, a PR template, or the owner says so | 5 steps; invitation and contributions welcome only if CONTRIBUTING.md exists |
 | contact | full | Who to contact and the project link | The owner supplies the contact details | 1 contact line plus the project link; an email address only if the owner chose to publish it |
 | stats-cards | full | GitHub statistics as live images. Variants: stats card, top languages, stats card in HTML, dashboard table, visitor counter, centered visitor counter | The user asks for stats cards; the GitHub user exists | <= 4 live widgets (override 3); full track and full profile only |
+| star-history | full | How the star count of the repository grew, as a live chart. Variants: light and dark chart, single image | The user asks for the chart; the repository is public on GitHub | 1 chart, which counts toward the live widgets (override 3); full track only |
 | map | full | An interactive map. Variants: GeoJSON (the source's example), TopoJSON (added by the kit; the source names the format only) | A GeoJSON or TopoJSON file in the repo | 1 map; data from that file |
 | contents | full | What a collection repository holds, for a reader who picks a file from it. Variants: folder table, how-to-use steps, link table, link with a guide to its contents | The repository is a collection of files to pick from (templates, examples, guides); each row or link names a folder or file that exists | <= 7 rows per table, <= 3 columns; how-to-use: 3 to 5 steps |
 | profile | profile | Profile-track pack: intro, current focus, project cards as a table, contact pills; full profile (override 12): the seven iuricode profile styles, one ready-made file each in `templates/profile-styles/` | Only when composing PROFILE.core.md, or a full profile | Whole profile <= 60 lines, checked by reading, not by `scripts/check.mjs`; no live stat widgets |
