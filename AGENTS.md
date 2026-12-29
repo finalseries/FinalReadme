@@ -29,6 +29,7 @@ for a README built from a full template. Profile READMEs are checked by reading.
 | `blocks/<id>.md` | Snippets for one block | 1 to 4 `## variant:` sections (more only where `blocks/INDEX.md` says so); one fenced snippet each, at most 3 note lines. No metadata. |
 | `docs/BADGE-CATALOG.md` | Ready-made badge URLs, card previews with their code, themes and icon names | URLs copied from the source repositories; each section names its source and states every change (host, names, labels). |
 | `docs/FORMATTING.md` | Alerts, collapsed sections, diagrams and maps, each rendered next to the Markdown that produces it | Written for the kit; the rendered result and its code block stay identical. |
+| `docs/SOCIAL-PREVIEW.md` | How to make a banner or social preview image with Socialify | The image is downloaded and committed or uploaded, never hotlinked. |
 | `docs/LEGACY-COVERAGE.md` | Where each othneildrew and iuricode pattern lives in the kit | One row per pattern; no empty cell. Update it when a block or template it names changes. |
 | `THIRD_PARTY_NOTICES.md` | Licence notices for adapted material | Keep in step with what the blocks adapt. |
 | `agent/SSOT.md` | The README / AGENTS.md / llms.txt boundary | Change the table and the rules together. |

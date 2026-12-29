@@ -50,6 +50,7 @@ Without theme switching the reader sees the `<img>` file only; see docs/RENDERIN
 ````
 
 Replaces everything from the hero marker through the nav-link row.
+No banner file yet: docs/SOCIAL-PREVIEW.md shows how the owner makes one with Socialify and commits it.
 
 ## variant: centered-logo-links
 
