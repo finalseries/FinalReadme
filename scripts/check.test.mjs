@@ -225,6 +225,31 @@ test('widget hosts pass the full track and fail the lean track', () => {
   assert.equal((lean.out.match(/image host is not allowed on the lean track/g) || []).length, 6);
 });
 
+test('a star history chart is one live widget on the full track and fails the lean track', () => {
+  const chart = (n) => [
+    '<picture>',
+    `  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=o/r${n}&type=date&theme=dark">`,
+    `  <img src="https://api.star-history.com/chart?repos=o/r${n}&type=date" alt="Star history chart">`,
+    '</picture>',
+  ];
+  const readme = (n) => ['<!-- block:star-history · light and dark chart -->', ...range(n).flatMap(chart), ''].join('\n');
+  const four = checkFull(readme(4));
+  assert.equal(four.status, 0, four.out);
+  const five = checkFull(readme(5));
+  assert.equal(five.status, 1);
+  assert.match(five.out, /: 5 live widgets, cap is 4 \(full track\)$/m);
+  const lean = check(readme(1));
+  assert.equal(lean.status, 1);
+  assert.match(lean.out, /^README\.md:1: block "star-history" belongs to the full track; check with --track full$/m);
+  assert.equal((lean.out.match(/image host is not allowed on the lean track/g) || []).length, 2);
+});
+
+test('another path on the star history host fails the full track', () => {
+  const r = checkFull('![Rank](https://api.star-history.com/badge?repo=o/r&type=rank)\n');
+  assert.equal(r.status, 1);
+  assert.match(r.out, /^README\.md:1: image host is not on the allow-list in blocks\/INDEX\.md: https:\/\/api\.star-history\.com\/badge/m);
+});
+
 test('an image host outside the allow-list fails the full track', () => {
   const r = checkFull('<img src="https://cards.example.com/api?username=octocat" alt="stats">\n');
   assert.equal(r.status, 1);
